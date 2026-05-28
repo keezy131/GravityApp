@@ -1,0 +1,41 @@
+# Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.cache
+*.vs/
+.vs/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Backup files
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# OxyPlot temp files
+*.oxyplot
